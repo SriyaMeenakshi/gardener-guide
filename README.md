@@ -14,7 +14,7 @@
 
 ### 🌐 Live
 
-**Website:** https://gardener-guide-2hqt.vercel.app/  ·  **API:** https://gardener-guide-api.onrender.com/api/health
+**Website:** https://gardener-guide-2hqt.vercel.app/ 
 
 *The API runs on a free tier that sleeps when idle: the first request after a quiet spell can take up to a minute.*
 
