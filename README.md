@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Gardener Guide 📗
+#  Gardener Guide 
 
 ### Discover • Learn • Grow
 
